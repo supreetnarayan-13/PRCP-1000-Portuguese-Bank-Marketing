@@ -28,14 +28,15 @@ Dummy baseline, Logistic Regression, Decision Tree, Random Forest, HistGradientB
 ## Results
 | Metric (test set) | Value |
 |---|---|
-| Best model | [model name] |
-| ROC-AUC | [value] |
-| PR-AUC | [value] |
-| Recall | [value] |
-| Precision | [value] |
+| Best model | Tuned HistGradientBoosting (threshold 0.671) |
+| ROC-AUC | 0.813 |
+| PR-AUC | 0.482 |
+| Precision | 0.466 |
+| Recall | 0.597 |
+| F1 | 0.523 |
 
-Calling the top [30]% of customers by model score reaches about [value]% of all buyers.
-Most important features: [e.g. euribor3m, previous outcome, month, contact type, age].
+Calling the top 20% of customers by model score reaches about 67% of all buyers (top 30%: 75%). The top decile converts at 51.7%, about 4.6 times the average rate.
+Most important features: nr.employed, cons.price.idx, contact, euribor3m, cons.conf.idx, emp.var.rate.
 
 ## Key findings
 - Conversion is higher for customers who subscribed in a previous campaign, for cellular contacts, in low interest-rate periods, and for students and retired customers
